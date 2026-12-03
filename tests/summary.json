@@ -1,0 +1,18 @@
+{
+  "1.16.1": {
+    "cases": 60,
+    "exact_top1": 51
+  },
+  "1.18_default": {
+    "cases": 60,
+    "exact_top1": 51
+  },
+  "1.18_five_sentences": {
+    "cases": 60,
+    "exact_top1": 49
+  },
+  "1.18_reranker": {
+    "cases": 60,
+    "exact_top1": 51
+  }
+}
